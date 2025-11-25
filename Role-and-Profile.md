@@ -5,7 +5,7 @@
 <img width="438" height="141" alt="image" src="https://github.com/user-attachments/assets/2b7d66ed-49f9-4a21-a9f1-b0fb43cb375e" />
 
 ## 2. Grant Create session, create tablespace privs to role SHAR1?
-Ans:
+## Ans:
 <img width="730" height="153" alt="image" src="https://github.com/user-attachments/assets/26419fc6-9aee-4b8b-a3d9-87559485f986" />
 
 ## 3. Grant role SHAR1 to user SHAUSR?
